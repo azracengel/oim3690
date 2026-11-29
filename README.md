@@ -20,3 +20,11 @@
 
 ## Ask AI
 [Ask AI on Vercel](https://oim3690-nine.vercel.app/ai-chat.html)
+
+
+## Mini Project 4 — Internship & Visa Sponsorship Checker
+
+A Chrome extension designed to help international students identify visa sponsorship, CPT, OPT, and work authorization information in LinkedIn job postings.
+
+- [Project Website](https://azracengel.github.io/internship-sponsorship-checker/)
+- [GitHub Repository](https://github.com/azracengel/internship-sponsorship-checker)
