@@ -28,3 +28,10 @@ A Chrome extension designed to help international students identify visa sponsor
 
 - [Project Website](https://azracengel.github.io/internship-sponsorship-checker/)
 - [GitHub Repository](https://github.com/azracengel/internship-sponsorship-checker)
+
+## Final Project — Before I Forget
+
+An AI-powered family memory archive that helps users preserve the life stories of their loved ones through personalized interviews, saved memories, and AI-generated memoirs.
+
+- [Live Website](https://before-i-forget-eight.vercel.app/)
+- [GitHub Repository](https://github.com/azracengel/before-i-forget)
